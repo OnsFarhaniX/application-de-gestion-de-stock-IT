@@ -1,0 +1,217 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+header {
+    position: relative;
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+header img {
+    height: 60px;
+    transition: transform 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.1);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+header nav ul li a {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease, padding-bottom 0.3s ease;
+}
+
+header nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #ff7f50;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #ff7f50;
+    padding-bottom: 5px;
+}
+
+header nav ul li a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+header .btn {
+    background-color: #ff7f50;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+header .btn:hover {
+    background-color: #ff5733;
+    transform: translateY(-5px);
+}
+
+.login-section {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 1));
+    padding: 80px 10%;
+    text-align: center;
+    color: #333;
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.login-section h1 {
+    font-size: 60px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.login-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.login-section label {
+    font-size: 18px;
+    color: #333;
+    font-weight: 700;
+}
+
+.login-section input[type="email"],
+.login-section input[type="password"] {
+    padding: 15px;
+    font-size: 18px;
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.login-section input[type="email"]:focus,
+.login-section input[type="password"]:focus {
+    border-color: #ff7f50;
+}
+
+.login-section button[type="submit"] {
+    background-color: #ff7f50;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 18px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-section button[type="submit"]:hover {
+    background-color: #ff5733;
+    transform: translateY(-5px);
+}
+
+
+.login-section p {
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+footer {
+    background-color: #202020;
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+    margin-top: 80px;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .login-section {
+        padding: 40px 20px;
+    }
+
+    .login-section h1 {
+        font-size: 50px;
+    }
+
+    .login-section input[type="email"],
+    .login-section input[type="password"],
+    .login-section button[type="submit"] {
+        max-width: 100%;
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

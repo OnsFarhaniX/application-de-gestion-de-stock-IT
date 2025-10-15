@@ -1,0 +1,237 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header Styles */
+header {
+    position: relative;
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+header img {
+    height: 60px;
+    transition: transform 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.1);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+header nav ul li a {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease, padding-bottom 0.3s ease;
+}
+
+header nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #ff7f50;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #ff7f50;
+    padding-bottom: 5px;
+}
+
+header nav ul li a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+header .btn {
+    background-color: #ff7f50;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+header .btn:hover {
+    background-color: #ff5733;
+    transform: translateY(-5px);
+}
+
+/* About Section Styles */
+.about {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 1));
+    padding: 80px 10%;
+    color: #333;
+    text-align: center;
+    font-size: 18px;
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.about h1 {
+    font-size: 60px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.about h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #ff7f50;
+}
+
+.about p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: #666;
+    animation: fadeInUp 1.2s ease-out;
+}
+
+.about ul {
+    list-style: none;
+    margin-top: 30px;
+    padding-left: 0;
+}
+
+.about ul li {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 15px;
+    color: #444;
+    transition: color 0.3s ease;
+}
+
+.about ul li:hover {
+    color: #ff7f50;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer Styles */
+footer {
+    background-color: #202020;
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+    margin-top: 80px;
+}
+
+/* Animation for Section Titles */
+@keyframes fadeInFromLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+footer .social-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+footer .social-links li {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+footer .social-links li:hover {
+    transform: translateY(-5px);
+}
+
+footer .social-links li a img {
+    height: 50px;
+    width: 50px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+footer .social-links li a img:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about {
+        padding: 40px 20px;
+    }
+
+    .about h1 {
+        font-size: 50px;
+    }
+
+    .about h2 {
+        font-size: 24px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+}

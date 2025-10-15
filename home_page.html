@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sujet autoliv</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <header>
+        <a href="https://www.autoliv.com/">
+            <img src="Autoliv_logo_2.webp" alt="logo" height="50" width="100">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="home_page.html">Home Page</a></li>
+                <li><a href="about_page.html">About</a></li>
+                
+            </ul>
+          
+        </nav>
+        <a href="login_page.php" class="btn">login</a> 
+
+        
+    </header>
+    <div class="header-image">
+        <img src="a15.jpg" alt="image" style="width: 100%; height: 50;">
+    </div>
+    <section class="hero">
+        <h1>Streamline IT Procurement</h1>
+        <p>Efficiently manage the purchase of IT equipment and software for Autoliv</p>
+        <a href="login_page.php" class="btn-primary">Get started now</a>
+    </section>
+    <section class="features">
+        <div class="feature">
+            <h2>Centralized Requests</h2>
+            <p>Manage IT stock requests and distribution efficiently in one centralized system</p>
+        </div>
+        <div class="feature">
+            <h2>Budget Tracking</h2>
+            <p>Monitor stock levels, track items, and ensure proper allocation within your IT inventory</p>
+        </div>
+        <div class="feature">
+            <h2>Vendor Management</h2>
+            <p>Easily manage and assign IT equipment to employees, ensuring efficient distribution</p>
+        </div>
+    </section>
+    <footer>  
+        <ul class="social-links">
+            <li>
+                <a href="https://www.linkedin.com/company/autoliv/about/" target="_blank">
+                    <img src="image.png" alt="linkedin" title="linkedin" height="40" width="40">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.facebook.com/AutolivInc/?locale=fr_FR" target="_blank">
+                    <img src="facebook-icon-symbol-4.jpg" alt="Facebook" title="Facebook" height="40" width="40">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.youtube.com/channel/UCpRLWz7tuZ42lUhKMGV_74Q" target="_blank">
+                    <img src="152810.png" alt="youtube" title="youtube" height="40" width="40">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/autolivinc/" target="_blank">
+                    <img src="15874.png" alt="instagram" title="instagram" height="40" width="40">
+                </a>
+            </li>
+        </ul></footer>
+    <script>
+        const slides = document.querySelector('.slides');
+        let index = 0;
+
+        function showNextSlide() {
+            index = (index + 1) % 3; 
+            slides.style.transform = `translateX(-${index * 100}%)`;
+        }
+
+        setInterval(showNextSlide, 5000);
+    </script>
+</body>
+</html>
